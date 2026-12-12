@@ -10,4 +10,5 @@ app_file: app.py
 pinned: false
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+<img width="792" height="732" alt="image" src="https://github.com/user-attachments/assets/e87b76c6-2743-4b0e-8981-a4d1333c9211" />
+
